@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>fontend-quizz-app</title>
+		<link rel="stylesheet" href="../style.css" />
+		<link rel="stylesheet" href="../toggle.css" />
+	</head>
+	<body>
+		<header>
+			<div class="div-header">
+				<img src="../assets/html.svg" alt="html" />
+				<h2>HTML</h2>
+			</div>
+			<div class="div-mode">
+				<img src="../assets/sun.svg" alt="sun" />
+				<label class="switch">
+					<input type="checkbox" />
+					<span class="slider round"></span>
+				</label>
+				<img src="../assets/moon.svg" alt="moon" />
+			</div>
+		</header>
+		<main>
+			<div class="head-question">
+				<p>Question <span>1</span> of 10</p>
+				<p class="question" id="questions">
+					Which of these color contrast ratios defines the minimum WCAG 2.1
+					Level AA requirement for normal text?
+				</p>
+				<progress max="100" value="10"></progress>
+			</div>
+			<div class="container">
+				<button class="div-theme great">
+					<div class="letter-div great-letter">
+						<p>A</p>
+					</div>
+					<h2 id="question">4.5 : 1</h2>
+					<img src="../assets/great.svg" alt="great" class="icon" />
+				</button>
+				<button class="div-theme selected">
+					<div class="letter-div selected-letter">
+						<p>B</p>
+					</div>
+					<h2 id="question">3 : 1</h2>
+				</button>
+				<button class="div-theme error">
+					<div class="letter-div error-letter">
+						<p>C</p>
+					</div>
+					<h2 id="question">2.5 : 1</h2>
+					<img src="../assets/error.svg" alt="error" class="icon" />
+				</button>
+				<button class="div-theme">
+					<div class="letter-div">
+						<p>D</p>
+					</div>
+					<h2 id="question">5 : 1</h2>
+				</button>
+                <button class="submit-btn">Submit Answer</button>
+			</div>
+		</main>
+		<script src="../main.js"></script>
+	</body>
+</html>
